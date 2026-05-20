@@ -1,0 +1,2 @@
+row_id,title,pipeline,action,classification,confidence,reason,old_relative_path,new_relative_path,size_bytes,sha256_before,sha256_after,checksum_match
+paper-2023-02,Pricing Lane Changes,READY-TO-UPLOAD/PUBLIC,moved,code,medium,code directory hint; subtree preserved,shared_sources/lane-change-pricing-gtlc-microapi-2023.md,code/legacy/shared_sources/lane-change-pricing-gtlc-microapi-2023.md,1013,9ed60991d254c6a9184504fdf08a88ec990c7b0abd24819c93078ae087d4e2b7,9ed60991d254c6a9184504fdf08a88ec990c7b0abd24819c93078ae087d4e2b7,yes
